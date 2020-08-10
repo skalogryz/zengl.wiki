@@ -4,6 +4,6 @@ There are different flavors of the texture rendering
 
 * texture2d_Draw - Renders texture with set parameters and specified texture coordinates.
 * ssprite2d_Draw - Renders static sprite with set parameters.
-* asprite2d_Draw - Renders animated sprite with set parameters.
+* asprite2d_Draw - Renders animated sprite (of the specified frame) with set parameters. The frames information is provided with [[Texture]] itself.
 * csprite2d_Draw - Renders specified part of sprite with set parameters.
 
