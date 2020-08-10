@@ -1,6 +1,6 @@
 The sprites unit is used to render sprites on a target.
 
-Each function shares the same set of parameters [[#Common Parameters|described below]]
+Each function shares the same set of parameters [[Sprites#Common Parameters|described below]]
 
 * texture2d_Draw - Renders texture with set parameters and specified texture coordinates.
 * ssprite2d_Draw - Renders static sprite with set parameters.
