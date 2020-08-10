@@ -1,9 +1,8 @@
 The sprites unit is used to render sprites on a target.
 
 Each function shares the same set of parameters [[Sprites#Common Parameters|described below]]
-
+* ssprite2d_Draw - Renders static sprite with set parameters. (The most basic function)
 * texture2d_Draw - Renders texture with set parameters and specified texture coordinates.
-* ssprite2d_Draw - Renders static sprite with set parameters.
 * asprite2d_Draw - Renders animated sprite (of the specified frame) with set parameters. The frames information is provided with [[Texture]] itself.
 * csprite2d_Draw - Renders specified part of sprite with set parameters.
 
@@ -22,4 +21,15 @@ Each function shares the same set of parameters [[Sprites#Common Parameters|desc
 *  FX [in]
 :Bitmask of effects. Possible bits are FX_BLEND, FX_COLOR, FX2D_FLIPX, FX2D_FLIPY, FX2D_VCA, FX2D_VCHANGE and FX2D_SCALE. 
 
-==FX Falgs==
+==FX Flags==
+
+==texture2d_Draw==
+Additional parameter:
+* TexCoord - the texture coordinates to be used
+
+==asprite2d_Draw==
+Additional parameter:
+* Frame - the frame that needs to be drawn
+==csprite2d_Draw==
+Additional parameter:
+* CutRect - Rectangle which will be “cut” from sprite and rendered. Possible values for X, Y, W and H of rectangle are restricted by size of sprite.
