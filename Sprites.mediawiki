@@ -10,21 +10,16 @@ Each function shares the same set of parameters [[#Common Parameters|described b
 
 ==Common Parameters==
 * Texture [in]
-;Texture for sprite.
-
+:Texture for sprite.
 * X [in], Y [in]
-;Coordinates of the top left corner of sprite on screen.
-
+:Coordinates of the top left corner of sprite on screen.
 * W [in], H [in]
-;Width and height of sprite on screen.
-
+:Width and height of sprite on screen.
 * Angle [in]
-;Degree of rotation relative to the center of sprite.
-
+:Degree of rotation relative to the center of sprite.
 * Alpha [in]
-;Level of transparency.
-
+:Level of transparency.
 *  FX [in]
-;Bitmask of effects. Possible bits are FX_BLEND, FX_COLOR, FX2D_FLIPX, FX2D_FLIPY, FX2D_VCA, FX2D_VCHANGE and FX2D_SCALE. 
+:Bitmask of effects. Possible bits are FX_BLEND, FX_COLOR, FX2D_FLIPX, FX2D_FLIPY, FX2D_VCA, FX2D_VCHANGE and FX2D_SCALE. 
 
 ==FX Falgs==
