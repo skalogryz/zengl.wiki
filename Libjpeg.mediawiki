@@ -20,3 +20,7 @@ You might need to edit Makefile there, to add "-I" parameter, so the compiler kn
      x86_64-w64-mingw32-gcc jpeg_helper.c -c -ox86_64-win64/jpeg_helper.o -O2 -s -ffast-math -std=c99 -I path\to\libjpeg
 
 Another way is to copy jpeg_helper.c into libjpeg folder and compile form there. 
+
+The folder '''x86_64-win64''' might need to be created manually, if  the compiler is complaining about missing directory.
+
+Once done, copy all .o files into zengl\lib\jpeg\x86_64-win64 
