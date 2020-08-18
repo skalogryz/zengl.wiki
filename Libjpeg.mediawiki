@@ -4,4 +4,4 @@ Gcc should be used based on MingW backage, Cygwin might create GPL dependencies 
 
 One of the ways to get win64 gcc is to download with win32 http://win-builds.org/
 
- C:\winbuilds2\bin\mingw32-make.exe -fmakefile.dj
+ C:\winbuilds\bin\mingw32-make.exe -fmakefile.dj
