@@ -1,3 +1,6 @@
+The latest version/sources of libjpeg (as well as the history of it) can be found at http://ijg.org.
+Binaries are not supplied on the official so you'll have to build libjpeg at least for Windows yourself.
+
 ==Building Windown==
 In order to build libjpeg for FPC it should be compiled with gcc compiler.
 Gcc should be used based on MingW backage, Cygwin might create GPL dependencies on the resulting object files
