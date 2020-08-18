@@ -1,0 +1,7 @@
+==Building Windown==
+In order to build libjpeg for FPC it should be compiled with gcc compiler.
+Gcc should be used based on MingW backage, Cygwin might create GPL dependencies on the resulting object files
+
+One of the ways to get win64 gcc is to download with win32 http://win-builds.org/
+
+ C:\winbuilds2\bin\mingw32-make.exe -fmakefile.dj
