@@ -24,3 +24,15 @@ Another way is to copy jpeg_helper.c into libjpeg folder and compile form there.
 The folder '''x86_64-win64''' might need to be created manually, if  the compiler is complaining about missing directory.
 
 Once done, copy all .o files into zengl\lib\jpeg\x86_64-win64 
+
+
+Compiling for with MingW might create a dependency on "__imp___acrt_iob_func". It can be worked around by creating additional declarations at implementation section of jpeg
+ {$ifdef mswindows}
+ function __iob_func(index: LongWord): pointer; cdecl; external;
+ 
+ function __imp___acrt_iob_func(index: LongWord): pointer; cdecl; public; alias :'__imp___acrt_iob_func';
+ begin
+   Result := __iob_func(index);
+ end;
+ {$endif} 
+another approach is to remove the use of '''fprintf()''' from libjpeg. It's likely to be used at jerror()
