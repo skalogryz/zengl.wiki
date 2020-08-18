@@ -5,6 +5,16 @@ Binaries are not supplied on the official so you'll have to build libjpeg at lea
 In order to build libjpeg for FPC it should be compiled with gcc compiler.
 Gcc should be used based on MingW backage, Cygwin might create GPL dependencies on the resulting object files
 
-One of the ways to get win64 gcc is to download with win32 http://win-builds.org/
+One of the ways to get win64 gcc is to download with win32 http://win-builds.org/.
+
+Go to libjpeg library, and run the following command line:
 
  C:\winbuilds\bin\mingw32-make.exe -fmakefile.dj
+
+This should build a lot of .o files. The make file might fail on creation .a. ZenGL bindings are using .o files anyway.
+
+Then jpeg_helper.c needs to be built. Go to zengl\lib\jpeg. 
+
+You might need to edit Makefile there, to add "-I" parameter
+ win64:
+     x86_64-w64-mingw32-gcc jpeg_helper.c -c -ox86_64-win64/jpeg_helper.o -O2 -s -ffast-math -std=c99 -I path\to\libjpeg
